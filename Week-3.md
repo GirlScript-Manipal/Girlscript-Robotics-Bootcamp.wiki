@@ -6,6 +6,11 @@
 > 4. Servo Motors
 > 5. Stepper Motors
 
+Write a short report explaining what you have read and submit the same
+
 2. Watch this tutorial to familiarize with python and numpy libraries
-[Python Tutorial](https://www.youtube.com/watch?v=rfscVS0vtbw)
-[Numpy Library](https://www.youtube.com/watch?v=QUT1VHiLmmI)
+`[Python Tutorial](https://www.youtube.com/watch?v=rfscVS0vtbw)`
+`[Numpy Library](https://www.youtube.com/watch?v=QUT1VHiLmmI)`
+
+3. Dual boot your system using this tutorial
+`[Tutorial for dual booting](https://www.youtube.com/watch?v=-iSAyiicyQY)`
